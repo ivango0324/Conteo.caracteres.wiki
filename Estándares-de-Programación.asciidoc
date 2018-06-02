@@ -4,13 +4,13 @@ Java - Estándares de programación
 Índice
 
 1. Estándares de programación
-    1.1. Introducción
-    1.2. Organización de ficheros
-           1.2.1. Fichero fuente Java (.java)
-                     1.2.1.1. Comentarios de inicio
-                     1.2.1.2. Sentencias de paquete
-                     1.2.1.3. Sentencias de importación
-                     1.2.1.4. Declaraciones de clases e interfaces
+    Introducción
+    Organización de ficheros
+          Fichero fuente Java (.java)
+          Comentarios de inicio  
+          Sentencias de paquete   
+          Sentencias de importación
+          Declaraciones de clases e interfaces
     1.3. Sangría
            1.3.1. Longitud de línea
            1.3.2. División de líneas
