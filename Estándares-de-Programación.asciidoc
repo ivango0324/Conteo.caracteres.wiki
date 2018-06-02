@@ -17,8 +17,6 @@ Permite que cualquier programador entienda y pueda mantener la aplicación. En m
 
 Los estándares de programación mejoran la legibilidad del código, al mismo tiempo que permiten su compresión rápida.
 
-
-
 1.2. Organización de ficheros
 
 Las clases en Java se agrupan en paquetes. Estos paquetes se deben organizar de manera jerárquica, de forma que todo código desarrollado para 
